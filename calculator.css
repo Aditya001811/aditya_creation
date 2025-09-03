@@ -1,0 +1,37 @@
+#calculator{
+    border: 1px solid black;
+    border-radius: 5px;
+    width: 200px;
+   
+    background-color: rgb(23, 19, 23);
+    
+
+}
+#display{
+    margin: 10px;
+    width: 85%;
+    font-size: 25px;
+    background-color:whitesmoke;
+}
+.button-container{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    transition: all 0.1s;
+}
+.button{
+    width: 45px;
+    height: 45px;
+    margin: 3px;
+}
+.button-container:hover{
+   // background-color: rgb(69, 53, 85);
+    transition: all 0.1s;
+}
+.button:hover{
+    background-color: rgb(92, 76, 215);
+    transition: all 0.1s;
+    border-radius: 10px;
+    transform: scale(1.1);
+    border: none;
+}
